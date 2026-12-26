@@ -1,0 +1,7 @@
+# Wi-Fi password, server address and MQTT key
+include/secrets.h
+
+# Build files
+.pio/
+.cache/
+compile_commands.json
